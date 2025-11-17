@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Inter:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #05060a;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* HEADER -------------------------------- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    backdrop-filter: blur(12px);
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.nav a {
+    margin-left: 30px;
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #fff;
+}
+
+/* HERO -------------------------------- */
+.hero {
+    height: 100vh;
+    background: url('assets/bg.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.hero-content h1 {
+    font-size: 70px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.hero-content h1 span {
+    color: #00eaff;
+    text-shadow: 0 0 20px #00eaff;
+}
+
+.hero-content p {
+    margin: 15px 0 30px;
+    font-size: 20px;
+    color: #e0e0e0;
+}
+
+.btn {
+    padding: 12px 28px;
+    font-size: 18px;
+    background: #00eaff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* TRENDS -------------------------------- */
+.trends {
+    padding: 100px 60px;
+    text-align: center;
+}
+
+.trend-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.trend-card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.trend-card:hover {
+    transform: translateY(-8px);
+}
+
+.trend-title {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.trend-value {
+    font-size: 36px;
+    font-weight: 600;
+    color: #00eaff;
+}
+
+/* FEATURES -------------------------------- */
+.features {
+    padding: 100px 60px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.feature {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/* FOOTER -------------------------------- */
+.footer {
+    text-align: center;
+    padding: 40px;
+    opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+    .hero-content h1 {
+        font-size: 42px;
+    }
+}
